@@ -1,0 +1,4 @@
+# generated_utc=2000-01-01T00:00:00+00:00
+# covered_until_utc=2000-01-02T00:00:00+00:00
+time_utc,currency,impact,title
+2000-01-01T13:30:00+00:00,USD,high,EXAMPLE ONLY - replace with real events
